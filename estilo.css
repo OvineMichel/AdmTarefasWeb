@@ -1,0 +1,107 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+:root{
+    --azul: rgb(47, 47, 219);
+}
+
+.displayFlex{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.botao{
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: var(--azul);
+    color: white;
+    max-width: 500px;
+    width: 100%;
+    cursor: pointer;
+    transition: 200ms ease-in-out;
+}
+.botao:hover{
+    background-color: rgb(14, 14, 75);
+}
+
+.input{
+    border: none;
+    padding: 10px;
+    border: 1px solid rgba(0,0,0,0.2);
+    border-radius: 10px;
+    width: 15vw;
+}
+
+*{
+    margin:0;
+    font-family: "Roboto";
+    box-sizing: border-box;
+}
+
+html{
+    height: 100%;
+}
+
+body{
+    height: inherit;
+}
+
+#MainLogin{
+    height: inherit;
+    flex-direction: column;
+    gap: 30px;
+    color: var(--azul);
+}
+
+#MainLogin h1{
+    font-size: clamp(20px, 2vw, 4vw);
+}
+
+header{
+    background-color: var(--azul);
+    padding: 20px;
+}
+
+header > h1{
+    color: white;
+}
+
+footer{
+    background-color: var(--azul);
+    padding: 20px;
+    flex-direction: column;
+}
+
+footer h3{
+    color: white;
+
+}
+
+footer a{
+    font-style: oblique;
+    color: white;
+}
+
+#FormularioLogin{
+    flex-direction: column;
+    gap: 20px;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+#FormularioLogin div{
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    font-size: 23px;
+    gap: 10px;
+}
+
+#FormularioLogin input{
+    border: none;
+    height: 100%;
+    font-size: 15px;
+}
