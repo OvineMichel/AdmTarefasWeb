@@ -3,23 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Inseri Tarefa</title>
+    <title>Inserir Tarefa</title>
+    <link rel="stylesheet" href="estilo.css"/>
 </head>
 <body>
-    <form action="#" method="POST">
-        <p>Insira as informações da nova tarerefa</p>
-        <input type="text" id="Descrição" name="descricao" placeholder="Digite a Descrição required />
-        <label for="descricao">Descricao</label>
-        <input type="date" alt="Data Limite" name="dataLim" required/>
-        <label for="dataLim">Data limite</label>
-        <p>Defina uma prioridade para a sua tarefa</p>
-            <input type="radio" name="prioridade" value="0" id="baixa_prioridade" required>
-            <label for="baixa_prioridade">Baixa</label>
-            <input type="radio" name="prioridade" value="1" id="media_prioridade" required>
-            <label for="media_prioridade">Média</label>
-            <input type="radio" name="prioridade" value="2" id="alta_prioridade" required>
-            <label for="alta_prioridade">Alta</label>
-        <button>Enviar</button>
-    </form>
+    <header class="displayFlex cabecalhoInterno">
+        <h1>Gerenciador de Tarefas</h1>
+        <nav class="displayFlex">
+            <a href="tarefas.html">Tarefas</a>
+            <a href="novaTarefa.html" class="ativo">Nova tarefa</a>
+            <a href="index.html">Sair</a>
+        </nav>
+    </header>
+    <main id="MainNovaTarefa" class="displayFlex conteudo">
+        <h1>Insira as informações da nova tarefa</h1>
+        <form action="#" method="POST" id="FormularioTarefa" class="formulario displayFlex">
+            <div class="campo">
+                <label for="Descricao">Descrição</label>
+                <div class="input">
+                    <input type="text" id="Descricao" name="descricao" placeholder="Digite a descrição" required />
+                </div>
+            </div>
+            <div class="campo">
+                <label for="DataLimite">Data limite</label>
+                <div class="input">
+                    <input type="date" id="DataLimite" name="dataLim" required />
+                </div>
+            </div>
+            <div class="campo">
+                <p id="LabelPrioridade">Defina uma prioridade para a sua tarefa</p>
+                <div class="opcoes" role="radiogroup" aria-labelledby="LabelPrioridade">
+                    <input type="radio" name="prioridade" value="0" id="baixa_prioridade" required>
+                    <label for="baixa_prioridade">Baixa</label>
+                    <input type="radio" name="prioridade" value="1" id="media_prioridade" required>
+                    <label for="media_prioridade">Média</label>
+                    <input type="radio" name="prioridade" value="2" id="alta_prioridade" required>
+                    <label for="alta_prioridade">Alta</label>
+                </div>
+            </div>
+            <button class="botao">Enviar</button>
+        </form>
+    </main>
+    <footer class="displayFlex">
+        <h3>Projeto realizado pelos alunos do IFSul - Santana do livramento</h3>
+        <a href="https://github.com/OvineMichel/AdmTarefasWeb">GitHub do Projeto</a>
+    </footer>
 </body>
 </html>

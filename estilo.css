@@ -1,43 +1,24 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
 
+/* Valores padrão*/
 :root{
-    --azul: rgb(47, 47, 219);
+    --azul: rgb(52, 52, 187);
+    --azul-escuro: rgb(14, 14, 75);
+    --azul-claro: rgba(52, 52, 187, 0.07);
+    --borda: rgba(0, 0, 0, 0.2);
+    --verde: rgb(30, 130, 76);
+    --verde-escuro: rgb(18, 84, 49);
+    --amarelo: rgb(214, 150, 10);
+    --vermelho: rgb(200, 48, 48);
+    --vermelho-escuro: rgb(130, 28, 28);
 }
 
-.displayFlex{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
 
-.botao{
-    border: none;
-    border-radius: 10px;
-    padding: 10px;
-    background-color: var(--azul);
-    color: white;
-    max-width: 500px;
-    width: 100%;
-    cursor: pointer;
-    transition: 200ms ease-in-out;
-}
-.botao:hover{
-    background-color: rgb(14, 14, 75);
-}
-
-.input{
-    border: none;
-    padding: 10px;
-    border: 1px solid rgba(0,0,0,0.2);
-    border-radius: 10px;
-    width: 15vw;
-}
 
 *{
-    margin:0;
-    font-family: "Roboto";
+    margin: 0;
+    font-family: "Roboto", sans-serif;
     box-sizing: border-box;
 }
 
@@ -46,19 +27,27 @@ html{
 }
 
 body{
-    height: inherit;
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
 }
 
-#MainLogin{
-    height: inherit;
-    flex-direction: column;
-    gap: 30px;
+main{
+    flex: 1;
     color: var(--azul);
 }
 
-#MainLogin h1{
+main h1{
+    text-align: center;
     font-size: clamp(20px, 2vw, 4vw);
 }
+
+.displayFlex{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
 
 header{
     background-color: var(--azul);
@@ -70,6 +59,7 @@ header > h1{
 }
 
 footer{
+    text-align: center;
     background-color: var(--azul);
     padding: 20px;
     flex-direction: column;
@@ -77,7 +67,6 @@ footer{
 
 footer h3{
     color: white;
-
 }
 
 footer a{
@@ -85,23 +74,281 @@ footer a{
     color: white;
 }
 
-#FormularioLogin{
+/* Cabeçalho das páginas internas: título + navegação */
+.cabecalhoInterno{
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.cabecalhoInterno nav{
+    gap: 10px;
+}
+
+.cabecalhoInterno nav a{
+    color: white;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 10px;
+    transition: 200ms ease-in-out;
+}
+
+.cabecalhoInterno nav a:hover,
+.cabecalhoInterno nav a.ativo{
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+
+.botao{
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: var(--azul);
+    color: white;
+    max-width: 500px;
+    width: 100%;
+    cursor: pointer;
+    transition: 200ms ease-in-out;
+    text-align: center;
+    text-decoration: none;
+    font-size: 16px;
+}
+.botao:hover{
+    background-color: var(--azul-escuro);
+}
+
+.botao-auto{
+    width: auto;
+    padding: 10px 20px;
+}
+
+.botao-pequeno{
+    width: auto;
+    padding: 6px 12px;
+    font-size: 13px;
+}
+
+.botao-perigo{
+    background-color: var(--vermelho);
+}
+.botao-perigo:hover{
+    background-color: var(--vermelho-escuro);
+}
+
+.botao-sucesso{
+    background-color: var(--verde);
+}
+.botao-sucesso:hover{
+    background-color: var(--verde-escuro);
+}
+
+/* ---- Campo de entrada ( input) ---- */
+.input{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+    width: 100%;
+    font-size: 23px;
+    transition: 200ms ease-in-out;
+}
+
+.input:focus-within{
+    border-color: var(--azul);
+    box-shadow: 0 0 0 3px rgba(52, 52, 187, 0.15);
+}
+
+.input input{
+    border: none;
+    outline: none;
+    background: transparent;
+    width: 100%;
+    height: 100%;
+    font-size: 15px;
+}
+
+
+.formulario{
     flex-direction: column;
     gap: 20px;
     padding: 30px;
     border-radius: 10px;
+    width: min(100%, 420px);
+    background-color: white;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
 }
 
-#FormularioLogin div{
+.campo{
     display: flex;
-    justify-content: start;
-    align-items: start;
-    font-size: 23px;
+    flex-direction: column;
+    gap: 6px;
+    width: 100%;
+}
+
+.campo > label,
+.campo > p{
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--azul);
+}
+
+
+.opcoes{
+    position: relative;
+    display: flex;
     gap: 10px;
 }
 
-#FormularioLogin input{
-    border: none;
-    height: 100%;
-    font-size: 15px;
+.opcoes input{
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.opcoes label{
+    flex: 1;
+    text-align: center;
+    padding: 10px;
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+    color: #444;
+    cursor: pointer;
+    transition: 200ms ease-in-out;
+}
+
+.opcoes label:hover{
+    background-color: var(--azul-claro);
+}
+
+.opcoes input:focus-visible + label{
+    outline: 2px solid var(--azul);
+    outline-offset: 2px;
+}
+
+.opcoes input:checked + label{
+    color: white;
+    border-color: transparent;
+}
+
+.opcoes input[value="0"]:checked + label{ background-color: var(--verde); }
+.opcoes input[value="1"]:checked + label{ background-color: var(--amarelo); }
+.opcoes input[value="2"]:checked + label{ background-color: var(--vermelho); }
+
+.prioridade{
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 500;
+    color: white;
+}
+.prioridade-baixa{ background-color: var(--verde); }
+.prioridade-media{ background-color: var(--amarelo); }
+.prioridade-alta{ background-color: var(--vermelho); }
+
+
+.tabela-container{
+    width: 100%;
+    max-width: 1000px;
+    overflow-x: auto;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+table{
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+}
+
+th{
+    background-color: var(--azul);
+    color: white;
+    text-align: left;
+    font-weight: 500;
+    padding: 14px 16px;
+}
+
+td{
+    padding: 14px 16px;
+    color: #222;
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+tbody tr{
+    transition: 200ms ease-in-out;
+}
+
+tbody tr:hover{
+    background-color: var(--azul-claro);
+}
+
+.acoes{
+    display: flex;
+    gap: 8px;
+}
+
+.conteudo{
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 30px;
+    padding: 40px 20px;
+}
+
+.barraTitulo{
+    width: 100%;
+    max-width: 1000px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+#FormularioTarefa{
+    width: min(100%, 560px);
+}
+
+#MainLogin{
+    align-items: stretch;
+}
+
+.lado{
+    flex: 1;
+    flex-direction: column;
+    gap: 30px;
+    padding: 40px;
+}
+
+#LadoEsquerdo{
+    background-color: var(--azul-claro);
+    text-align: center;
+}
+
+#LadoEsquerdo h2{
+    font-size: clamp(24px, 2.6vw, 40px);
+}
+
+#LadoEsquerdo p{
+    max-width: 45ch;
+    font-size: clamp(15px, 1.2vw, 19px);
+    line-height: 1.6;
+}
+
+@media (max-width: 800px){
+    #MainLogin{
+        flex-direction: column;
+    }
+
+    .lado{
+        width: 100%;
+        padding: 30px 20px;
+    }
+
+    .opcoes{
+        flex-direction: column;
+    }
 }

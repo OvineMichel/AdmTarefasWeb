@@ -4,52 +4,79 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tarefas</title>
+    <link rel="stylesheet" href="estilo.css"/>
 </head>
 <body>
-    <table border="1">
-    <thead>
-        <tr>
-            <th>Descrição</th>
-            <th>Data Limite</th>
-            <th>Prioridade</th>
-            <th>Ações</th>
-        </tr>
-    </thead>
+    <header class="displayFlex cabecalhoInterno">
+        <h1>Gerenciador de Tarefas</h1>
+        <nav class="displayFlex">
+            <a href="tarefas.html" class="ativo">Tarefas</a>
+            <a href="novaTarefa.html">Nova tarefa</a>
+            <a href="index.html">Sair</a>
+        </nav>
+    </header>
+    <main id="MainTarefas" class="displayFlex conteudo">
+        <div class="barraTitulo displayFlex">
+            <h1>Suas tarefas</h1>
+            <a href="novaTarefa.html" class="botao botao-auto">+ Nova tarefa</a>
+        </div>
+        <div class="tabela-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Descrição</th>
+                        <th>Data Limite</th>
+                        <th>Prioridade</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
 
-    <tbody>
-        <tr>
-            <td>Desenvolver relatório</td>
-            <td>15/11/2026</td>
-            <td>Alta</td>
-            <td>
-                <button>Excluir</button>
-                <button>Editar</button>
-                <button>Concluir</button>
-            </td>
-        </tr>
+                <tbody>
+                    <tr>
+                        <td>Desenvolver relatório</td>
+                        <td>15/11/2026</td>
+                        <td><span class="prioridade prioridade-alta">Alta</span></td>
+                        <td>
+                            <div class="acoes">
+                                <button class="botao botao-pequeno botao-perigo">Excluir</button>
+                                <button class="botao botao-pequeno">Editar</button>
+                                <button class="botao botao-pequeno botao-sucesso">Concluir</button>
+                            </div>
+                        </td>
+                    </tr>
 
-        <tr>
-            <td>Revisar documentação</td>
-            <td>18/11/2026</td>
-            <td>Média</td>
-            <td>
-                <button>Excluir</button>
-                <button>Editar</button>
-                <button>Concluir</button>
-            </td>
-        </tr>
+                    <tr>
+                        <td>Revisar documentação</td>
+                        <td>18/11/2026</td>
+                        <td><span class="prioridade prioridade-media">Média</span></td>
+                        <td>
+                            <div class="acoes">
+                                <button class="botao botao-pequeno botao-perigo">Excluir</button>
+                                <button class="botao botao-pequeno">Editar</button>
+                                <button class="botao botao-pequeno botao-sucesso">Concluir</button>
+                            </div>
+                        </td>
+                    </tr>
 
-        <tr>
-            <td>Organizar arquivos</td>
-            <td>20/11/2026</td>
-            <td>Baixa</td>
-            <td>
-                <button>Excluir</button>
-                <button>Editar</button>
-                <button>Concluir</button>
-            </td>
-        </tr>
-    </tbody>
-</table>
+                    <tr>
+                        <td>Organizar arquivos</td>
+                        <td>20/11/2026</td>
+                        <td><span class="prioridade prioridade-baixa">Baixa</span></td>
+                        <td>
+                            <div class="acoes">
+                                <button class="botao botao-pequeno botao-perigo">Excluir</button>
+                                <button class="botao botao-pequeno">Editar</button>
+                                <button class="botao botao-pequeno botao-sucesso">Concluir</button>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+    <footer class="displayFlex">
+        <h3>Projeto realizado pelos alunos do IFSul - Santana do livramento</h3>
+        <a href="https://github.com/OvineMichel/AdmTarefasWeb">GitHub do Projeto</a>
+    </footer>
 </body>
 </html>

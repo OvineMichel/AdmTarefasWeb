@@ -11,18 +11,25 @@
         <h1>Seja bem vindo</h1>
     </header>
     <main id="MainLogin" class="displayFlex">
-        <h1>Insira seus dados para realizar login no sistema.</h1>
-    <form action="#" method="POST" id="FormularioLogin" class="displayFlex">
-        <div class="input">
-            <img src="../assets/mail.png" height="23">
-            <input type="email" placeholder="Email" id="Email" name="email" required/>
-        </div>
-        <div class="input">
-            <img src="../assets/key.png" height="23">
-            <input type="password" placeholder="Senha" id="Senha" name="senha" minlength="8" required />
-        </div>
-        <button class="botao">Enviar</button>
-    </form>
+        <section id="LadoEsquerdo" class="lado displayFlex">
+            <h2>Sistema de Gerenciamento de Tarefas</h2>
+            <p>Organize suas atividades em um só lugar: cadastre novas tarefas, defina prazos e prioridades e acompanhe o que já foi concluído.</p>
+            <p>Faça login para começar.</p>
+        </section>
+        <section id="LadoDireito" class="lado displayFlex">
+            <h1>Insira seus dados para realizar login no sistema.</h1>
+            <form action="#" method="POST" id="FormularioLogin" class="formulario displayFlex">
+                <div class="input">
+                    <img src="assets/mail.png" height="23" alt="">
+                    <input type="email" placeholder="Email" id="Email" name="email" required/>
+                </div>
+                <div class="input">
+                    <img src="assets/key.png" height="23" alt="">
+                    <input type="password" placeholder="Senha" id="Senha" name="senha" minlength="8" required />
+                </div>
+                <button class="botao">Enviar</button>
+            </form>
+        </section>
     </main>
     <footer class="displayFlex">
         <h3>Projeto realizado pelos alunos do IFSul - Santana do livramento</h3>
